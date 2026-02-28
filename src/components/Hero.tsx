@@ -59,63 +59,12 @@ export default function Hero() {
                                 <div className="w-16 h-1.5 bg-border-dark rounded-full"></div>
                             </div>
 
-                            {/* Dummy App Screen */}
-                            <div className="bg-background-dark w-full h-full rounded-[2.5rem] overflow-hidden relative flex flex-col border border-border-dark">
-                                <div className="pt-12 px-5 pb-6 bg-gradient-to-b from-primary-dark to-background-dark text-white rounded-b-3xl border-b border-border-light/30">
-                                    <p className="text-sm text-text-muted mb-1 font-medium">안전 운전하세요, 지훈님</p>
-                                    <h3 className="text-2xl font-bold text-white">내 차량 건강 현황</h3>
-                                    <div className="mt-4 flex items-center gap-3">
-                                        <div className="w-16 h-16 bg-surface-dark/50 rounded-full flex items-center justify-center backdrop-blur-sm border border-primary/30 shadow-[0_0_15px_rgba(13,127,242,0.2)]">
-                                            <span className="text-xl font-bold text-primary-light">98</span>
-                                            <span className="text-xs ml-0.5 text-text-muted">점</span>
-                                        </div>
-                                        <div>
-                                            <p className="font-semibold text-white">상태가 매우 좋습니다!</p>
-                                            <p className="text-xs text-text-secondary mt-1">마지막 진단: 방금 전</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div className="flex-1 p-5 overflow-y-auto space-y-4 hide-scrollbar">
-                                    <div className="bg-surface-card rounded-2xl p-4 border border-border-dark flex items-center gap-4">
-                                        <div className="w-10 h-10 rounded-full bg-success/10 flex items-center justify-center shrink-0 border border-success/20">
-                                            <Activity className="w-5 h-5 text-success" />
-                                        </div>
-                                        <div>
-                                            <h4 className="font-bold text-white text-sm">엔진 소리 분석</h4>
-                                            <p className="text-xs text-text-secondary mt-0.5">고장 징후 없음 (정상 수치)</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="bg-surface-card rounded-2xl p-4 border border-border-dark">
-                                        <div className="flex justify-between items-center mb-3">
-                                            <span className="font-bold text-white text-sm">소모품 관리</span>
-                                            <span className="text-xs font-semibold text-warning bg-warning/10 px-2 py-1 rounded-full border border-warning/20">2개 항목 점검 필요</span>
-                                        </div>
-                                        <div className="space-y-3">
-                                            <div>
-                                                <div className="flex justify-between text-xs mb-1">
-                                                    <span className="text-text-muted font-medium">엔진오일</span>
-                                                    <span className="text-error font-bold">교체 임박</span>
-                                                </div>
-                                                <div className="w-full bg-input-dark rounded-full h-1.5 overflow-hidden">
-                                                    <div className="bg-error h-1.5 rounded-full w-[95%] shadow-[0_0_8px_rgba(255,107,107,0.6)]"></div>
-                                                </div>
-                                            </div>
-                                            <div>
-                                                <div className="flex justify-between text-xs mb-1">
-                                                    <span className="text-text-muted font-medium">브레이크 패드</span>
-                                                    <span className="text-success font-bold">양호</span>
-                                                </div>
-                                                <div className="w-full bg-input-dark rounded-full h-1.5 overflow-hidden">
-                                                    <div className="bg-success h-1.5 rounded-full w-[40%] shadow-[0_0_8px_rgba(11,218,91,0.4)]"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                </div>
-                            </div>
+                            {/* App Screen Screenshot */}
+                            <img
+                                src="/app-screen1.jpeg"
+                                alt="Carbom App Dashboard"
+                                className="w-full h-full object-cover rounded-[2.5rem]"
+                            />
                         </div>
 
                         {/* Floating Notification */}
