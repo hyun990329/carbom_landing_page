@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d7ff2;
+  --color-primary-dark: #0b6bc9;
+  --color-secondary: #a855f7;
+  --color-primary-glow: #00f0ff;
+  --color-primary-light: #00f2fe;
+
+  --color-background-dark: #101922;
+  --color-background-light: #f5f7f8;
+
+  --color-surface-dark: #16212b;
+  --color-surface-card: #1b2127;
+  --color-surface-highlight: #232d3a;
+
+  --color-input-dark: #182634;
+  --color-input-border: #2d3b4e;
+
+  --color-border-dark: #2A3441;
+  --color-border-light: #314d68;
+
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #9cabba;
+  --color-text-dim: #6b7280;
+
+  --color-deep-black: #020202;
+  --color-success: #0bda5b;
+  --color-premium: #c5a059;
+  --color-error: #ff6b6b;
+  --color-warning: #f59e0b;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-background-dark text-white overflow-x-hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  }
+}
